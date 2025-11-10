@@ -1,0 +1,84 @@
+name: wasil_driver
+description: تطبيق السائقين - واصل العراق
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # API & Network
+  http: ^1.1.0
+  
+  # Firebase (إذا كنت تحتاجها)
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  
+  # Maps & Location
+  flutter_map: ^8.2.1
+  latlong2: ^0.9.0
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  
+  # State Management
+  provider: ^6.1.2
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  
+  # UI
+  lottie: ^3.3.1
+  flutter_spinkit: ^5.2.1
+  url_launcher: ^6.2.1
+  
+  # Permissions
+  permission_handler: ^12.0.0+1
+  
+  # Utils
+  intl: any
+  cupertino_icons: ^1.0.8
+  
+  # Image Picker (للصور في ApiService)
+  image_picker: ^1.0.4
+  http_parser: ^4.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/lotties/
+
+  fonts:
+    - family: myFont
+      fonts:
+        - asset: assets/fonts/ExpoArabic-Book.ttf
+    - family: rFont
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+    - family: bFont
+      fonts:
+        - asset: assets/fonts/Tajawal-Bold.ttf
+    - family: tFont
+      fonts:
+        - asset: assets/fonts/ArefRuqaa-Regular.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/app_logo.png"
+  adaptive_icon_background: "#0277BD"
+  adaptive_icon_foreground: "assets/images/app_logo.png"
